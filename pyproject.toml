@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logwise"
+version = "1.0.0"
+description = "CLI tool to analyze, search, and summarize large text files and logs"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "nord342"}
+]
+keywords = [
+    "log-analyzer",
+    "text-analysis",
+    "cli",
+    "log-parser",
+    "debugging",
+    "regex-search",
+    "developer-tools",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Debuggers",
+    "Topic :: System :: Logging",
+    "Topic :: Text Processing :: General",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+ai = ["anthropic>=0.39.0"]
+all = ["anthropic>=0.39.0"]
+
+[project.urls]
+Homepage = "https://github.com/nord342/logwise"
+Repository = "https://github.com/nord342/logwise"
+Issues = "https://github.com/nord342/logwise/issues"
+
+[project.scripts]
+logwise = "logwise.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["logwise*"]
